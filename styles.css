@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    text-align: center;
+}
+
+ol, ul {
+    list-style-position: inside;
+}
+
+ol li::marker{
+    font-weight: bold;
+    font-size: 24px;
+}
+li{
+    margin: 12px;
+    font-weight: 500;
+    font-size: 24px;
+}
+
+#home{
+    background-color: rgb(185, 150, 103);
+}
+
+#pasta{
+    background-color: rgb(235, 227, 142);
+}
+
+#bread{
+    background-color: rgb(167, 167, 14);
+}
+
+#soda{
+    background-color: rgb(121, 194, 11);
+}
+
+.return{
+    background-color: black;
+    height: 20px;
+    width: 50px;
+    margin: 25px;
+    padding: 10px;
+    font-size: large;
+}
+
+h1 {
+    text-align: center;
+    background-color: black;
+    color: white;
+    margin-bottom: 20px;
+    padding: 10px;
+    font-size: 42px;
+}
+
+h2{
+    font-size: 36px;
+    text-decoration: underline;
+    padding: 10px;
+    margin: 14px;
+}
+
+h3 {
+    font-size: 30px;
+    text-decoration: underline;
+    padding: 10px;
+    margin: 14px;
+}
+
+p {
+    font-size: 26px;
+    font-weight: 500;
+    padding: 10px;
+    margin: 14px;
+}
+
+.recipe {
+    background-color:gray;
+    margin-top: 15px;
+    padding: 10px;
+    font-size: 32px;
+}
